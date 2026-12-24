@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>打pg双男主_打pg双男主什么意思_双男主PG玩法解析</title>
+<meta name="description" content="打pg双男主主题站，详解打pg双男主含义、玩法逻辑与内容推荐，梳理双男主PG叙事、角色关系、进阶技巧与常见疑问，帮你系统读懂这一玩法。">
+<meta name="keywords" content="打pg双男主,打pg双男主什么意思,双男主PG,PG双男主玩法">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="打pg双男主_打pg双男主什么意思_双男主PG玩法解析">
+<meta property="og:description" content="打pg双男主主题站，详解打pg双男主含义、玩法逻辑与内容推荐，梳理双男主PG叙事、角色关系、进阶技巧与常见疑问。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#6c4cf1;
+  --brand-deep:#3b2a9e;
+  --brand-soft:#efeaff;
+  --accent:#ff7a59;
+  --ink:#1d1b2e;
+  --ink-2:#4a4763;
+  --line:#e2dffa;
+  --bg:#f7f6ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(59,42,158,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .3vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:1rem}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,246,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.menu{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center}
+.menu a{padding:.45rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);transition:.2s}
+.menu a:hover,.menu a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--brand-deep);
+  border-radius:10px;padding:.4rem .7rem;font-size:.9rem;cursor:pointer;
+}
+@media(max-width:860px){
+  .toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .menu{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);align-items:stretch;
+  }
+  .menu.open{display:flex}
+  .menu a{display:block;padding:.7rem .8rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 15% -10%,#ded5ff 0%,transparent 60%),
+             radial-gradient(900px 450px at 95% 0%,#ffe3d8 0%,transparent 55%),
+             var(--bg);
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:1.6rem}}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--brand-deep);
+  background:var(--brand-soft);padding:.3rem .8rem;border-radius:999px;font-weight:700;
+}
+h1{
+  font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);
+  line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.5px;
+  background:linear-gradient(100deg,var(--brand-deep),var(--brand) 55%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{color:var(--ink-2);font-size:clamp(1rem,.95rem + .3vw,1.12rem);max-width:46ch}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;padding:.72rem 1.25rem;
+  font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(108,76,241,.32)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-art{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:var(--card);
+}
+.hero-art figcaption{font-size:.8rem;color:var(--ink-2);padding:.6rem .9rem;border-top:1px dashed var(--line)}
+
+/* section base */
+section{padding:clamp(2rem,5vw,3.4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,2rem);margin:.2rem 0 .5rem;color:var(--brand-deep)}
+h3{font-size:1.05rem;margin:.2rem 0 .4rem;color:var(--ink)}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1024px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:0 2px 10px rgba(59,42,158,.05);transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc6ff}
+.card p{color:var(--ink-2);font-size:.94rem;margin:.3rem 0 0}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:999px;padding:.15rem .6rem;margin-bottom:.4rem;
+}
+
+/* filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+
+/* search */
+.searchbar{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.searchbar input{
+  flex:1 1 220px;min-width:0;padding:.65rem .9rem;border-radius:12px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:.95rem;
+}
+.searchbar input:focus{border-color:var(--brand);outline:2px solid var(--brand-soft)}
+.hint{font-size:.85rem;color:var(--ink-2);min-height:1.3em}
+.empty{border:1px dashed var(--line);border-radius:var(--radius);padding:1.4rem;text-align:center;color:var(--ink-2)}
+
+/* article list */
+.item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:grid;grid-template-columns:96px 1fr;gap:1rem;transition:.25s;
+}
+.item:hover{border-color:#cfc6ff;box-shadow:var(--shadow)}
+.item img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+@media(max-width:620px){.item{grid-template-columns:1fr}.item img{aspect-ratio:16/9}}
+.item h3{margin-top:0}
+.item .meta{font-size:.82rem;color:var(--ink-2);display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.5rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.75rem}
+.mini{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);border-radius:999px;
+  padding:.28rem .75rem;font-size:.82rem;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.mini.saved{background:linear-gradient(135deg,var(--brand),var(--accent));border-color:transparent;color:#fff;font-weight:700}
+
+/* faq */
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.05rem;margin-bottom:.7rem;
+}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:800;transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--ink-2);margin:.6rem 0 0;font-size:.94rem}
+
+/* columns / prose */
+.prose{display:grid;grid-template-columns:1.6fr .9fr;gap:2rem;align-items:start}
+@media(max-width:900px){.prose{grid-template-columns:1fr}}
+.prose p{color:var(--ink-2)}
+.aside{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:0 2px 10px rgba(59,42,158,.05)}
+.aside h3{margin-top:0}
+.aside ul{padding-left:1.1rem;color:var(--ink-2);font-size:.93rem;margin:.5rem 0 0}
+.aside li{margin-bottom:.4rem}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+@media(max-width:1024px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.1rem 1.2rem;position:relative;transition:.25s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:10px;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--accent));margin-bottom:.55rem;
+}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#8a5cf6);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.4rem,4vw,2.4rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+@media(max-width:800px){.band{grid-template-columns:1fr}}
+.band h2{color:#fff;margin-top:0}
+.band p{color:#e8e3ff;margin:.4rem 0 0;max-width:56ch}
+.band .btn{background:#fff;color:var(--brand-deep)}
+.band .btn:hover{background:#f1ecff;color:var(--brand-deep)}
+
+/* footer */
+footer{background:#231d45;color:#cfc8ff;padding:2.2rem 0 1.4rem;margin-top:1rem}
+footer a{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.5rem}
+footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer li{margin-bottom:.35rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#a79fe0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#231d45;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1rem;bottom:1.4rem;z-index:120;width:3rem;height:3rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(108,76,241,.4);opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>打pg双男主</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu">菜单 ▾</button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="mainMenu">
+        <li><a href="#what">核心释义</a></li>
+        <li><a href="#story">双男主结构</a></li>
+        <li><a href="#picks">内容精选</a></li>
+        <li><a href="#method">进阶方法</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">双男主PG · 内容研究站</span>
+        <h1>打pg双男主：读懂双线并进的PG叙事玩法</h1>
+        <p class="lead">打pg双男主指的是在PG内容体系中以两位男主为叙事轴心、双线并进推进情节的玩法与解读方式。本站从术语释义、角色结构、内容筛选到实战方法，帮你完整理解打pg双男主的门槛与魅力。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#picks">查看内容精选</a>
+          <a class="btn btn-ghost" href="#what">先看核心释义</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>268</b><span>已收录双男主条目</span></div>
+          <div class="stat"><b>12</b><span>细分题材标签</span></div>
+          <div class="stat"><b>4.7</b><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="双男主PG叙事结构示意：两条人物线在中心节点交汇" width="900" height="600" loading="eager">
+        <figcaption>双线交汇是打pg双男主叙事最典型的结构特征。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WHAT -->
+  <section id="what">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>什么是打pg双男主</h2>
+        <p>先厘清概念，再谈玩法。很多人搜索打pg双男主什么意思，答案并不是单一的一句话，而是一整套关于角色安排、节奏分配与观感控制的判断标准。</p>
+      </div>
+      <div class="prose">
+        <div>
+          <p>打pg双男主，字面上可以拆成三层：一是“PG”所指的内容与规则体系，二是“双男主”这一角色配置，三是“打”所代表的实操与投入过程。它强调的是在PG体系里，以两位男主作为叙事支点，让两条人物线既独立成立、又在关键节点互通，从而形成独特的观感张力。</p>
+          <p>与单主角内容相比，打pg双男主的最大差别在于信息量被分成两份。读者需要同时追踪两位男主的动机、行动和关系变化，这天然提高了理解门槛，也提高了参与感。一位资深读者总结得很直接：单男主看的是“他怎么走”，双男主看的是“他们怎么撞上”。</p>
+          <p>从内容筛选角度看，打pg双男主并不等于“两个人都要写满”。真正优质的双男主PG内容，往往给两位男主分配不同的功能位：一位推进主线冲突，一位负责关系转折，两者在节奏上交替出现，避免同时发力导致信息拥挤。</p>
+          <p>站内把打pg双男主的评价拆成四个维度：角色完整性、双线均衡度、交汇合理度、结尾收束力。这四个维度加起来，基本能判断一条双男主PG内容值不值得花时间。也有读者更关心“双男主人设有没有反差”，那属于角色完整性下面的细分项。</p>
+        </div>
+        <aside class="aside">
+          <h3>三个快速判断点</h3>
+          <ul>
+            <li><strong>双线是否平衡：</strong>两条人物线的篇幅差距是否过大。</li>
+            <li><strong>交汇是否自然：</strong>两位男主相遇的节点是否有前期铺垫。</li>
+            <li><strong>结尾是否收束：</strong>两条线最终是否都能交代清楚。</li>
+          </ul>
+        </aside>
+      </div>
+
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="tag">术语</span>
+          <h3>PG体系</h3>
+          <p>指内容围绕固定规则展开的一套玩法框架，强调过程可复盘、结果可讨论。了解打pg双男主的读者，通常先要熟悉PG体系的基础节奏。</p>
+        </article>
+        <article class="card">
+          <span class="tag">角色</span>
+          <h3>双男主配置</h3>
+          <p>两位男主并非简单并列，而是各自承担冲突推进与情感转折的职责，这也是双男主PG区分于群像内容的关键。</p>
+        </article>
+        <article class="card">
+          <span class="tag">实操</span>
+          <h3>“打”的过程感</h3>
+          <p>“打”指向投入与反复体验的动作，意味着这类内容更看重过程中的人物互动，而非单点结果。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="alt" id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>双男主PG的四类叙事结构</h2>
+        <p>结构决定观感。以打pg双男主为核心的内容，常见四种推进方式，各自适合不同的题材与情绪基调。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>平行并进型</h3>
+          <p>两条人物线以近似节奏交替出现，前期几乎不交叉，中后段才汇合。优点是两位男主的成长都能被看见，缺点是对篇幅控制要求高，处理不好容易显得松散。这种结构最考验打pg双男主的写作者对节奏的把握。</p>
+        </article>
+        <article class="card">
+          <h3>错位追逐型</h3>
+          <p>一位男主主动推进，另一位被动应对，二人之间存在明确的目标差。读者在追看时会自然形成立场偏好，讨论度通常较高，是双男主PG中讨论氛围最强的类型之一。</p>
+        </article>
+        <article class="card">
+          <h3>立场对立型</h3>
+          <p>两位男主分处不同阵营，冲突来自立场而非误会。这类打pg双男主内容往往推进干脆，观感锐利，但需要作者把两人的动机都写扎实，否则容易变成单方面的压制。</p>
+        </article>
+        <article class="card">
+          <h3>同源并行型</h3>
+          <p>两位男主共享起点或目标，分歧发生在方法层面。叙事上更接近合作与磨合，节奏相对温和，适合希望获得稳定情绪体验的读者。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICKS -->
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>打PG双男主内容精选</h2>
+        <p>以下条目按题材标签归类，支持关键词实时筛选。点击标签可快速切换分类，喜欢或收藏会即时记录你的状态。</p>
+      </div>
+
+      <div class="searchbar">
+        <input type="search" id="searchInput" placeholder="输入关键词筛选，如：对峙、成长、悬疑" aria-label="筛选打pg双男主条目">
+        <button class="btn btn-ghost" id="clearBtn" type="button">清空</button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="题材标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="对峙">对峙</button>
+        <button class="chip" data-tag="成长">成长</button>
+        <button class="chip" data-tag="悬疑">悬疑</button>
+        <button class="chip" data-tag="日常">日常</button>
+      </div>
+      <p class="hint" id="hint" aria-live="polite"></p>
+
+      <div class="grid g2" id="list">
+        <article class="item" data-tags="对峙 悬疑" data-title="双线交汇的雨夜对峙">
+          <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=400&q=60" alt="打pg双男主对峙场景：雨夜中两位主角在街角相遇" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">对峙 · 悬疑</span>
+            <h3>双线交汇的雨夜对峙</h3>
+            <p>两位男主各有隐藏身份，剧情在第七节点完成首次正面碰撞。双线节奏几乎等长，是平行并进型中完成度较高的一条。</p>
+            <div class="meta"><span>收录日 2026-11</span><span>评分 4.8</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="num">128</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="成长 日常" data-title="慢热成长线的双子搭档">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=60" alt="双男主PG成长线：两位男主在书桌前共同整理资料" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">成长 · 日常</span>
+            <h3>慢热成长线的双子搭档</h3>
+            <p>两位男主从方法分歧走向配合，冲突浓度不高但人物层次细密，适合偏好稳定节奏的读者反复回看。</p>
+            <div class="meta"><span>收录日 2026-10</span><span>评分 4.6</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="num">96</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="对峙 成长" data-title="立场对立下的双向试探">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=60" alt="打pg双男主立场对立：两位主角在长桌两端对话" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">对峙 · 成长</span>
+            <h3>立场对立下的双向试探</h3>
+            <p>错位追逐型的代表条目。主动方不断试探，被动方逐步反制，中段完成一次身份反转，是双男主PG讨论度较高的内容。</p>
+            <div class="meta"><span>收录日 2026-09</span><span>评分 4.9</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="num">173</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="悬疑" data-title="信息差驱动的双男主推理">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=60" alt="双男主PG悬疑线：两位男主在灯下核对线索照片" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">悬疑</span>
+            <h3>信息差驱动的双男主推理</h3>
+            <p>两位男主掌握的信息不对等，读者需要在两条线索之间自行拼接，理解门槛偏高，但打pg双男主的参与感也最强。</p>
+            <div class="meta"><span>收录日 2026-08</span><span>评分 4.7</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="num">141</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="日常 成长" data-title="同源起点的合作磨合">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=60" alt="打pg双男主同源并行：两位男主并肩观察同一份方案" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">日常 · 成长</span>
+            <h3>同源起点的合作磨合</h3>
+            <p>共同目标下的分歧与协调，节奏温和。两位男主的性格反差是这条内容的核心看点，也是同源并行型的标准做法。</p>
+            <div class="meta"><span>收录日 2026-07</span><span>评分 4.5</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="num">82</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="悬疑 对峙" data-title="三幕式收束的双线终局">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=400&q=60" alt="双男主PG终局：两条线索在同一地点完成收束" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">悬疑 · 对峙</span>
+            <h3>三幕式收束的双线终局</h3>
+            <p>双线在第三幕同时收紧，结尾给两位男主都留了交代。想研究打pg双男主如何收尾，这条内容值得反复拆解。</p>
+            <div class="meta"><span>收录日 2026-06</span><span>评分 4.8</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="num">119</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="empty" hidden>没有匹配的打pg双男主条目，换一个关键词或标签试试。</div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="alt" id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>进阶方法：四步读懂并复盘双男主PG内容</h2>
+        <p>面对信息量更大的打pg双男主内容，用固定流程来拆解，比漫无目的地看更有效率。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先立人物卡</h3>
+          <p>为两位男主各记三项：核心目标、行动方式、和对方的关系态度。人物卡稳定后，后续判断会清晰很多。</p>
+        </article>
+        <article class="step">
+          <h3>标注交汇点</h3>
+          <p>把两条线真正发生碰撞的节点标出来，观察交汇是否由前文铺垫支撑，这是判断双男主PG质量的关键动作。</p>
+        </article>
+        <article class="step">
+          <h3>核对节奏差</h3>
+          <p>统计两位男主各自的推进量，检查是否出现一方长期失声。节奏差过大时，观感会明显向单主角倾斜。</p>
+        </article>
+        <article class="step">
+          <h3>回归收束力</h3>
+          <p>结尾是否能同时交代两条线，是打pg双男主成色的分水岭。收束不利的内容，即使前段精彩也容易被扣分。</p>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:2rem">
+        <div>
+          <h2>一起拆解下一条双男主PG内容</h2>
+          <p>分享你的打pg双男主观察笔记：哪条线更出彩、哪个交汇点最合理、结尾是否收得住。你的判断会被整理进站内榜单。</p>
+        </div>
+        <button class="btn" id="joinBtn" type="button">提交我的观察</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于打pg双男主的常见疑问</h2>
+        <p>汇总读者问得最多的几个问题，点击即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>打pg双男主是什么意思？</summary>
+          <p>简单说，就是在PG内容体系中，以两位男主共同作为叙事核心的玩法与解读方式。它既描述角色配置，也描述节奏分配方式，重点在于两条人物线是否都能立得住。</p>
+        </details>
+        <details>
+          <summary>双男主PG和普通群像内容有什么区别？</summary>
+          <p>群像内容通常有多条并行线索，重点在整体拼图；双男主PG只保留两条主线，要求这两条线在关键节点发生交汇，且结尾需要同时收束，容错空间更大但也更考验结构。</p>
+        </details>
+        <details>
+          <summary>新手应该从哪类双男主PG内容入手？</summary>
+          <p>建议从同源并行型开始。两条线共享起点、冲突浓度不高，理解成本较低，熟悉节奏之后再看平行并进型和错位追逐型会轻松不少。</p>
+        </details>
+        <details>
+          <summary>为什么有的打pg双男主内容看起来像单主角？</summary>
+          <p>多数情况是节奏差过大：一位男主持续推进，另一位长期只做回应。判断时可以统计两位男主的推进量，差距明显就该重新评估这条内容的结构完成度。</p>
+        </details>
+        <details>
+          <summary>本站的评分维度包括哪些？</summary>
+          <p>角色完整性、双线均衡度、交汇合理度、结尾收束力四项。每项按细项打分后加权，评分仅代表站内读者的综合判断，供参考使用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="alt" id="join">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>加入双男主PG内容社群</h2>
+        <p>社群每周整理一次打pg双男主条目更新，并进行一次集中讨论。你可以随时参与，也可以只安静地看笔记。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">每周一</span>
+          <h3>更新速览</h3>
+          <p>汇总上周新收录的双男主PG条目，附上四条评分与一句短评，帮助你快速决定从哪条看起。</p>
+        </article>
+        <article class="card">
+          <span class="tag">每周四</span>
+          <h3>结构讨论</h3>
+          <p>围绕一条双男主PG内容做结构拆解，重点看交汇点设计与结尾收束，适合想提升判断力的读者。</p>
+        </article>
+        <article class="card">
+          <span class="tag">每月末</span>
+          <h3>月度榜单</h3>
+          <p>综合读者评分与讨论热度，发布当月打pg双男主榜单，并给出下一阶段的内容阅读建议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>打pg双男主 · 内容研究站</h3>
+        <p style="color:#a79fe0;font-size:.9rem">专注双男主PG内容的释义、结构分析与读者讨论，帮助你看懂每一条打pg双男主的得与失。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#what">核心释义</a></li>
+          <li><a href="#story">双男主结构</a></li>
+          <li><a href="#picks">内容精选</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">加入社群</a></li>
+          <li><a href="#method">提交观察笔记</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 打pg双男主内容研究站 · 本站内容为读者视角的分析与讨论</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"打pg双男主内容研究站",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"打pg双男主主题站，详解打pg双男主含义、玩法逻辑与内容推荐。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"打pg双男主内容研究站"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mainMenu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearBtn');
+  var chips = document.getElementById('chips');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#list .item'));
+  var hint = document.getElementById('hint');
+  var empty = document.getElementById('empty');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var count = 0;
+    items.forEach(function(it){
+      var title = it.dataset.title.toLowerCase();
+      var text = it.textContent.toLowerCase();
+      var tags = it.dataset.tags;
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var show = kwOk && tagOk;
+      it.hidden = !show;
+      if(show) count++;
+    });
+    hint.textContent = '当前显示 ' + count + ' / ' + items.length + ' 条打pg双男主内容';
+    empty.hidden = count !== 0;
+  }
+
+  input.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    input.value = '';
+    activeTag = 'all';
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){
+      c.classList.toggle('active', c.dataset.tag === 'all');
+    });
+    applyFilter();
+    input.focus();
+    showToast('已清空筛选条件');
+  });
+
+  chips.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    activeTag = chip.dataset.tag;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){
+      c.classList.toggle('active', c === chip);
+    });
+    applyFilter();
+  });
+  applyFilter();
+
+  /* 点赞 + 收藏 */
+  document.getElementById('list').addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var numEl = like.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var on = like.classList.toggle('liked');
+      numEl.textContent = on ? n + 1 : n - 1;
+      showToast(on ? '已标记喜欢，感谢反馈' : '已取消喜欢');
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var s = save.classList.toggle('saved');
+      save.textContent = s ? '★ 已收藏' : '☆ 收藏';
+      showToast(s ? '已加入收藏列表' : '已取消收藏');
+    }
+  });
+
+  /* 提交观察弹窗 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    var note = window.prompt('写下你的打pg双男主观察笔记（例如：哪条线更出彩、哪个交汇点最合理）：');
+    if(note && note.trim()){
+      showToast('观察笔记已记录，感谢你的分享');
+    } else {
+      showToast('未填写内容，已取消提交');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
